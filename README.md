@@ -27,3 +27,7 @@
 pnpm run typecheck
 pnpm run test
 ```
+
+## ライセンス
+
+本リポジトリは [MIT License](LICENSE-MIT) または [Apache License, Version 2.0](LICENSE-APACHE)（`MIT OR Apache-2.0`）のいずれかを選択できるデュアルライセンスの下で公開されています。
