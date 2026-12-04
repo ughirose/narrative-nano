@@ -1,6 +1,6 @@
-import type { StateDeltaEvent } from '@schema';
+import type { StateDeltaEvent } from '@worldcraft/schema';
 
-export type { StateDeltaEvent } from '@schema';
+export type { StateDeltaEvent } from '@worldcraft/schema';
 
 export interface QuantizationParam {
   scale: number;

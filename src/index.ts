@@ -1,4 +1,4 @@
-import type { StateDeltaEvent } from '@schema';
+import type { StateDeltaEvent } from '@worldcraft/schema';
 import type { PlotailorIDE, InferenceResult } from './types.js';
 import { Int8ModelLoader } from './loader/int8-loader.js';
 import { SPSCRingBuffer } from './spsc/ring-buffer.js';
