@@ -21,6 +21,7 @@ export * from './tokenizer/ContextWindowSnapper.js';
 export * from './model/PredicateArgumentEventMapper.js';
 export * from './model/ContextDisambiguator.js';
 export * from './worker/WatchdogEngine.js';
+export * from './proofread/LocalProofreader.js';
 
 
 export class NanoInferenceWasm {
